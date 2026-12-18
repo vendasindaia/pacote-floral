@@ -1,0 +1,135 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Pacote Floral | Indaiá Eventos</title>
+<style>
+@font-face{font-family:'Montserrat';font-weight:300;font-display:swap;src:url('a/montserrat-300.woff2') format('woff2')}@font-face{font-family:'Montserrat';font-weight:400;font-display:swap;src:url('a/montserrat-400.woff2') format('woff2')}@font-face{font-family:'Montserrat';font-weight:500;font-display:swap;src:url('a/montserrat-500.woff2') format('woff2')}
+:root{--paper:#f7f6f2;--ink:#0a0a0a;--cinza:#6b6b6b;--fio:#d3d1cb;--pad:clamp(1.25rem,5vw,4.5rem);--max:1320px;--ease:cubic-bezier(.16,1,.3,1)}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:56px;-webkit-text-size-adjust:100%}
+body{background:var(--paper);color:var(--ink);font-family:'Montserrat','Segoe UI',system-ui,sans-serif;font-weight:300;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{display:block;max-width:100%}a{color:inherit;text-decoration:none}ul{list-style:none}
+i{font-style:normal;font-weight:500}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+.eyebrow{font-weight:400;font-size:clamp(.64rem,.85vw,.78rem);letter-spacing:.26em;text-transform:uppercase;color:var(--cinza)}
+.h{font-weight:300;font-size:clamp(2rem,4.4vw,3.8rem);line-height:1.06;letter-spacing:-.04em;margin-top:.3em}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .8s var(--ease),transform .8s var(--ease)}.rv.in{opacity:1;transform:none}
+/* barra */
+.nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:1rem;height:56px;padding:0 var(--pad);color:#fff;transition:background .35s,color .35s,box-shadow .35s}
+.nav img{height:20px;transition:filter .35s}
+.nav nav{display:flex;gap:clamp(.8rem,2.2vw,2.2rem);font-weight:400;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase}
+.nav.cl{background:rgba(247,246,242,.95);color:var(--ink);box-shadow:0 1px 0 var(--fio);backdrop-filter:blur(8px)}.nav.cl img{filter:brightness(0)}
+/* abertura */
+.hero{position:relative;min-height:92svh;display:flex;flex-direction:column;justify-content:flex-end;color:#fff;padding:0 var(--pad) clamp(2.6rem,7vh,5rem);overflow:hidden}
+.bg{position:absolute;inset:0;background-size:cover;background-position:center}
+.hero .bg{filter:brightness(.6)}.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,10,.4) 0,rgba(10,10,10,0) 30%,rgba(10,10,10,.75) 100%)}
+.hero>*:not(.bg){position:relative;z-index:1}
+.hero .eyebrow{color:#dcdcdc}
+.hero h1{font-weight:300;font-size:clamp(3.2rem,10.5vw,9.4rem);line-height:.98;letter-spacing:-.045em;margin-top:.12em}
+.hero p{font-size:clamp(1.1rem,1.9vw,1.7rem);letter-spacing:-.01em;max-width:24em;margin-top:.9em}
+/* os três */
+.tres{padding-top:clamp(3rem,7vw,6rem);padding-bottom:clamp(2rem,4vw,3.5rem)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(.9rem,2vw,1.8rem);margin-top:clamp(1.6rem,3vw,2.6rem)}
+.card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--fio);transition:transform .4s var(--ease),box-shadow .4s}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(10,10,10,.1)}
+.card .im{aspect-ratio:4/3;overflow:hidden}.card img{width:100%;height:100%;object-fit:cover}
+.card .c{padding:1.4rem 1.4rem 1.5rem;display:flex;flex-direction:column;flex:1}
+.card small{font-weight:400;font-size:.66rem;letter-spacing:.24em;text-transform:uppercase;color:var(--cinza)}
+.card h3{font-weight:300;font-size:clamp(1.6rem,2.6vw,2.3rem);letter-spacing:-.035em;line-height:1.1;margin:.2em 0 .7em}
+.card li{padding:.55em 0;border-top:1px solid var(--fio);font-size:clamp(.92rem,1.15vw,1.05rem)}
+.card .ir{margin-top:auto;padding-top:1.2em;font-weight:500;font-size:.68rem;letter-spacing:.22em;text-transform:uppercase}
+/* vale para os três */
+.comum{display:grid;grid-template-columns:repeat(4,1fr);border-top:2px solid var(--ink);margin:clamp(1rem,3vw,2.4rem) 0 clamp(3rem,7vw,6rem)}
+.comum div{padding:1.3em 1.2em 1.3em 0;border-bottom:1px solid var(--fio)}
+.comum b{display:block;font-weight:400;font-size:clamp(1.05rem,1.7vw,1.5rem);letter-spacing:-.02em}
+.comum span{display:block;color:var(--cinza);font-size:clamp(.85rem,1.05vw,.98rem);margin-top:.2em}
+/* nível */
+.faixa{border-top:1px solid var(--fio)}
+.faixa .in{max-width:var(--max);margin:0 auto;padding:clamp(3.2rem,8vw,6.5rem) var(--pad) clamp(.4rem,1.5vw,1.2rem)}
+.faixa .eyebrow{display:flex;align-items:center;gap:1rem}.faixa .eyebrow::after{content:'';flex:0 0 clamp(2.5rem,8vw,6rem);height:1px;background:var(--ink)}
+.faixa h2{font-weight:300;font-size:clamp(2.8rem,8vw,7.2rem);letter-spacing:-.045em;line-height:1;margin-top:.18em}
+.amb{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(1.4rem,4.5vw,4.5rem);align-items:center;padding:clamp(2.2rem,5vw,4.2rem) 0;border-bottom:1px solid var(--fio)}
+.amb.inv{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}.amb.inv .tx{order:2}
+.amb.larg{grid-template-columns:1fr;gap:1.6rem}.amb.larg .it{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));column-gap:3rem}
+.amb.so{grid-template-columns:1fr}.amb.so .it{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));column-gap:3rem}
+.amb h3{font-weight:300;font-size:clamp(1.7rem,3.2vw,2.8rem);letter-spacing:-.035em;line-height:1.1}
+.it{margin-top:1.1rem;border-top:2px solid var(--ink)}
+.it li{display:flex;gap:1.1rem;align-items:baseline;padding:.8em 0;border-bottom:1px solid var(--fio)}
+.it .q{flex:0 0 2.5ch;font-weight:300;font-size:clamp(1.5rem,2.4vw,2.1rem);letter-spacing:-.03em;line-height:1;color:var(--ink)}
+.it b{display:block;font-weight:400;font-size:clamp(1rem,1.35vw,1.2rem);line-height:1.3}
+.it small{display:block;color:var(--cinza);font-size:clamp(.84rem,1.02vw,.95rem);margin-top:.15em}
+.fts{display:grid;gap:clamp(.5rem,1vw,.9rem)}
+.fts.n1{grid-template-columns:1fr}.fts.n1 figure{aspect-ratio:4/3}
+.fts.n2{grid-template-columns:1fr 1fr}.fts.n2 figure{aspect-ratio:4/5}
+.fts.g3{grid-template-columns:repeat(3,1fr)}.fts.g3 figure{aspect-ratio:4/3}
+.fts.g4{grid-template-columns:repeat(4,1fr)}.fts.g4 figure{aspect-ratio:1/1}
+.fts.g5{grid-template-columns:repeat(5,1fr)}.fts.g5 figure{aspect-ratio:3/4}
+.fts figure{position:relative;overflow:hidden;background:#ebe9e3}
+.fts img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}.fts figure:hover img{transform:scale(1.04)}
+.fts figcaption{position:absolute;left:0;right:0;bottom:0;padding:2.6em .9em .8em;background:linear-gradient(transparent,rgba(10,10,10,.78));color:#fff;font-weight:500;font-size:clamp(.56rem,.8vw,.72rem);letter-spacing:.2em;text-transform:uppercase}
+.il{position:absolute;right:0;top:0;background:rgba(10,10,10,.5);color:#e6e6e6;font-weight:400;font-size:8px;letter-spacing:.18em;text-transform:uppercase;padding:4px 7px}
+.nao{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem .6rem;padding:1.6rem 0 clamp(3rem,7vw,6rem)}
+.nao span{font-weight:500;font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;color:var(--cinza);margin-right:.6rem}
+.nao em{font-style:normal;font-size:.9rem;color:var(--cinza);border:1px solid var(--fio);padding:.45em .9em;text-decoration:line-through;text-decoration-color:#a9a6a0}
+.nao.tudo em{text-decoration:none;color:var(--ink);border-color:var(--ink)}
+/* lado a lado */
+.lado{background:#fff;padding:clamp(3.4rem,8vw,7rem) 0;border-top:1px solid var(--fio)}
+.tw{overflow-x:auto;margin-top:clamp(1.4rem,3vw,2.4rem)}
+table{width:100%;min-width:680px;border-collapse:collapse;table-layout:fixed}
+th,td{padding:.85em .8em;text-align:left;font-size:clamp(.86rem,1.15vw,1.08rem);line-height:1.25;border-bottom:1px solid var(--fio);vertical-align:middle}
+thead th{position:sticky;top:56px;background:#fff;font-weight:400;font-size:clamp(1.1rem,2vw,1.9rem);letter-spacing:-.03em;border-bottom:2px solid var(--ink)}
+thead th small{display:block;font-weight:400;font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;color:var(--cinza)}
+tbody th{width:26%;font-weight:400;color:#2a2a2a}
+tr.g th{font-weight:500;font-size:.64rem;letter-spacing:.22em;text-transform:uppercase;color:var(--cinza);padding-top:2em;border-bottom:1px solid var(--ink)}
+td:last-child,thead th:last-child{background:rgba(10,10,10,.035)}
+.s{font-weight:500}.n{color:#b3b0aa}
+/* fecho */
+.fecho{text-align:center;padding:clamp(5rem,12vw,10rem) var(--pad);border-top:1px solid var(--fio)}
+.fecho h2{font-weight:300;font-size:clamp(2rem,5.6vw,5rem);letter-spacing:-.04em;line-height:1.08;max-width:16em;margin:0 auto}
+.fecho .eyebrow{margin-top:2.2em}
+footer{background:var(--ink);color:#b9b9b9;padding:2.4rem var(--pad);font-size:.76rem;line-height:1.7}
+footer img{height:22px;margin-bottom:1rem}footer p{max-width:64em}
+@media(max-width:860px){
+  .nav nav a.x{display:none}
+  .cards{grid-template-columns:1fr}.card{flex-direction:row}.card .im{flex:0 0 38%;aspect-ratio:auto}.card .c{padding:1rem 1.1rem}.card li:nth-child(n+4){display:none}
+  .comum{grid-template-columns:1fr 1fr}
+  .amb,.amb.inv{grid-template-columns:1fr}.amb.inv .tx{order:0}
+  .fts.g4{grid-template-columns:repeat(2,1fr)}.fts.g5{grid-template-columns:repeat(3,1fr)}
+  thead th{position:static}
+}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style></head><body>
+<div class="nav" id="nav"><a href="#topo"><img src="a/logo.png" alt="Indaiá Eventos"></a><nav><a href="#essencial">Essencial</a><a href="#privilege">Privilege</a><a href="#excellence">Excellence</a><a class="x" href="#lado">Lado a lado</a></nav></div>
+
+<header class="hero" id="topo"><div class="bg" style="background-image:url('a/f1.jpg')"></div>
+  <div class="eyebrow">Indaiá Eventos · Decoração</div><h1>Pacote <i>Floral</i></h1>
+  <p>Todo casamento tem uma essência.<br><i>É a flor que conta essa história.</i></p></header>
+
+<section class="tres wrap"><div class="rv"><div class="eyebrow">Três florais</div><h2 class="h">Três jeitos de <i>florir o grande dia</i></h2></div>
+  <div class="cards rv"><a class="card" href="#essencial"><div class="im"><img src="a/f2.jpg" alt="" loading="lazy"></div><div class="c"><small>01 · Leve e delicado</small><h3>Floral <i>Essencial</i></h3><ul><li>Arco com voal e 2 arranjos</li><li>Mini buquês na passarela</li><li>Arranjo baixo e delicado nas mesas</li><li>2 paletas</li></ul><span class="ir">Ver os itens ↓</span></div></a><a class="card" href="#privilege"><div class="im"><img src="a/f3.jpg" alt="" loading="lazy"></div><div class="c"><small>02 · Cheio e colorido</small><h3>Floral <i>Privilege</i></h3><ul><li>Arco em guirlanda</li><li>10 floreiras na passarela</li><li>Mesas cheias</li><li>4 paletas</li><li>Buquê de jogar e lapelas</li></ul><span class="ir">Ver os itens ↓</span></div></a><a class="card" href="#excellence"><div class="im"><img src="a/f4.jpg" alt="" loading="lazy"></div><div class="c"><small>03 · O completo</small><h3>Floral <i>Excellence</i></h3><ul><li>Arco coberto de flor</li><li>Passarela fechada de flor</li><li>Flores nobres</li><li>Mesa de doces florida até a base</li><li>Flor em 2 cenários</li></ul><span class="ir">Ver os itens ↓</span></div></a></div>
+  <div class="rv" style="margin-top:clamp(2.6rem,6vw,5rem)"><div class="eyebrow">Nos três</div></div>
+  <div class="comum rv"><div><b>Flores permanentes</b><span>de real toque</span></div><div><b>Montagem</b><span>pela nossa equipe, na paleta de vocês</span></div><div><b>Buquê da noiva</b><span>de flores naturais, e fica com vocês</span></div><div><b>Cor, flor e valor</b><span>garantidos hoje, sem depender da estação</span></div></div></section>
+
+<section class="nv" id="essencial">
+  <header class="faixa"><div class="in rv"><div class="eyebrow">01 · Leve e delicado</div><h2>Floral <i>Essencial</i></h2></div></header>
+  <div class="wrap"><div class="amb rv"><div class="tx"><h3>Cerimônia</h3><ul class="it"><li><span class="q">02</span><span><b>Arranjos de flores no arco</b><small>um no alto e outro na lateral, com voal drapeado</small></span></li><li><span class="q">10</span><span><b>Mini buquês na passarela</b><small>até 10, cinco de cada lado, presos com faixa de tule</small></span></li></ul></div><div class="fts n2"><figure><img src="a/f5.jpg" alt="Arco" loading="lazy"><figcaption>Arco</figcaption><span class="il">ilustrativa</span></figure><figure><img src="a/f6.jpg" alt="Passarela" loading="lazy"><figcaption>Passarela</figcaption><span class="il">ilustrativa</span></figure></div></div><div class="amb inv rv"><div class="tx"><h3>Mesas</h3><ul class="it"><li><span class="q">01</span><span><b>Arranjo na mesa dos noivos</b></span></li><li><span class="q">02</span><span><b>Arranjos pequenos na mesa de doces</b></span></li><li><span class="q">10</span><span><b>Mesas de convidados com arranjo</b><small>baixo e delicado, em até 10 mesas</small></span></li></ul></div><div class="fts n2"><figure><img src="a/f7.jpg" alt="Mesa de doces" loading="lazy"><figcaption>Mesa de doces</figcaption></figure><figure><img src="a/f8.jpg" alt="Convidados" loading="lazy"><figcaption>Convidados</figcaption></figure></div></div><div class="amb rv"><div class="tx"><h3>Cores e buquê</h3><ul class="it"><li><span class="q">02</span><span><b>Paletas clássicas, à escolha</b><small>branco e verde ou rosé e blush</small></span></li><li><span class="q">01</span><span><b>Buquê da noiva</b><small>de flores naturais, da estação</small></span></li></ul></div><div class="fts n2"><figure><img src="a/f9.jpg" alt="Branco e verde" loading="lazy"><figcaption>Branco e verde</figcaption><span class="il">ilustrativa</span></figure><figure><img src="a/f10.jpg" alt="Rosé e blush" loading="lazy"><figcaption>Rosé e blush</figcaption><span class="il">ilustrativa</span></figure></div></div>
+  <div class="nao rv"><span>Não inclui</span><em>Flor no aparador da cerimônia</em><em>Flor no guardanapo</em><em>Buquê de jogar e lapelas</em><em>Flor nos cenários</em></div></div></section>
+<section class="nv" id="privilege">
+  <header class="faixa"><div class="in rv"><div class="eyebrow">02 · Cheio e colorido</div><h2>Floral <i>Privilege</i></h2></div></header>
+  <div class="wrap"><div class="amb rv"><div class="tx"><h3>Cerimônia</h3><ul class="it"><li><span class="q">01</span><span><b>Arco em guirlanda</b><small>a flor corre pelo arco inteiro, de ponta a ponta</small></span></li><li><span class="q">01</span><span><b>Arranjo no aparador da cerimônia</b></span></li><li><span class="q">10</span><span><b>Floreiras na passarela</b><small>cinco de cada lado</small></span></li></ul></div><div class="fts n2"><figure><img src="a/f11.jpg" alt="Arco" loading="lazy"><figcaption>Arco</figcaption></figure><figure><img src="a/f12.jpg" alt="Passarela" loading="lazy"><figcaption>Passarela</figcaption></figure></div></div><div class="amb inv rv"><div class="tx"><h3>Mesas</h3><ul class="it"><li><span class="q">01</span><span><b>Arranjo frontal na mesa dos noivos</b><small>e flor no guardanapo</small></span></li><li><span class="q">04</span><span><b>Arranjos na mesa de doces</b><small>2 grandes e 2 pequenos</small></span></li><li><span class="q">10</span><span><b>Mesas de convidados com arranjo cheio</b><small>em até 10 mesas</small></span></li></ul></div><div class="fts n1"><figure><img src="a/f13.jpg" alt="Convidados, noivos e doces" loading="lazy"><figcaption>Convidados, noivos e doces</figcaption></figure></div></div><div class="amb larg rv"><div class="tx"><h3>Cores e flores</h3><ul class="it"><li><span class="q">04</span><span><b>Paletas</b><small>uma principal e uma de apoio</small></span></li><li><span class="q">·</span><span><b>Entram mais rosas, o cravo e a glicínia</b></span></li></ul></div><div class="fts g4"><figure><img src="a/f14.jpg" alt="Branco e verde" loading="lazy"><figcaption>Branco e verde</figcaption><span class="il">ilustrativa</span></figure><figure><img src="a/f15.jpg" alt="Rosé e blush" loading="lazy"><figcaption>Rosé e blush</figcaption><span class="il">ilustrativa</span></figure><figure><img src="a/f16.jpg" alt="Branco e azul" loading="lazy"><figcaption>Branco e azul</figcaption><span class="il">ilustrativa</span></figure><figure><img src="a/f17.jpg" alt="Pink e fúcsia" loading="lazy"><figcaption>Pink e fúcsia</figcaption><span class="il">ilustrativa</span></figure></div></div><div class="amb so rv"><div class="tx"><h3>Buquês</h3><ul class="it"><li><span class="q">01</span><span><b>Buquê da noiva</b></span></li><li><span class="q">01</span><span><b>Buquê de jogar</b></span></li><li><span class="q">·</span><span><b>Lapelas</b></span></li><li><span class="q">·</span><span><b>Todos de flores naturais</b></span></li></ul></div></div>
+  <div class="nao rv"><span>Não inclui</span><em>Flores nobres</em><em>Flor nos cenários</em></div></div></section>
+<section class="nv" id="excellence">
+  <header class="faixa"><div class="in rv"><div class="eyebrow">03 · O completo</div><h2>Floral <i>Excellence</i></h2></div></header>
+  <div class="wrap"><div class="amb rv"><div class="tx"><h3>Cerimônia</h3><ul class="it"><li><span class="q">01</span><span><b>Arco coberto de flor</b><small>da base ao alto</small></span></li><li><span class="q">01</span><span><b>Arranjo cheio no aparador da cerimônia</b><small>com flores nobres</small></span></li><li><span class="q">·</span><span><b>Passarela fechada de flor</b><small>dos dois lados, de ponta a ponta</small></span></li></ul></div><div class="fts n2"><figure><img src="a/f18.jpg" alt="Arco" loading="lazy"><figcaption>Arco</figcaption></figure><figure><img src="a/f4.jpg" alt="Passarela" loading="lazy"><figcaption>Passarela</figcaption><span class="il">ilustrativa</span></figure></div></div><div class="amb inv rv"><div class="tx"><h3>Mesas</h3><ul class="it"><li><span class="q">01</span><span><b>Arranjo frontal cheio na mesa dos noivos</b><small>e flor no guardanapo</small></span></li><li><span class="q">06</span><span><b>Arranjos na mesa de doces</b><small>2 grandes, 4 pequenos e flores na base da mesa</small></span></li><li><span class="q">10</span><span><b>Mesas de convidados com arranjo</b><small>alto ou baixo, à escolha, em até 10 mesas</small></span></li></ul></div><div class="fts n2"><figure><img src="a/f19.jpg" alt="Mesa de doces" loading="lazy"><figcaption>Mesa de doces</figcaption></figure><figure><img src="a/f20.jpg" alt="Flores na base" loading="lazy"><figcaption>Flores na base</figcaption></figure></div></div><div class="amb larg rv"><div class="tx"><h3>Flores nobres</h3><ul class="it"><li><span class="q">04</span><span><b>Paletas, com as flores nobres do acervo</b><small>uma principal e uma de apoio</small></span></li></ul></div><div class="fts g5"><figure><img src="a/f21.jpg" alt="Orquídeas" loading="lazy"><figcaption>Orquídeas</figcaption></figure><figure><img src="a/f22.jpg" alt="Peônia" loading="lazy"><figcaption>Peônia</figcaption><span class="il">ilustrativa</span></figure><figure><img src="a/f23.jpg" alt="Rosa inglesa" loading="lazy"><figcaption>Rosa inglesa</figcaption><span class="il">ilustrativa</span></figure><figure><img src="a/f24.jpg" alt="Hortênsias" loading="lazy"><figcaption>Hortênsias</figcaption><span class="il">ilustrativa</span></figure><figure><img src="a/f25.jpg" alt="Copo-de-leite" loading="lazy"><figcaption>Copo-de-leite</figcaption></figure></div></div><div class="amb larg rv"><div class="tx"><h3>Cenários e buquês</h3><ul class="it"><li><span class="q">02</span><span><b>Cenários com flor, à escolha</b><small>o cenário é contratado à parte: aqui entra só a flor</small></span></li><li><span class="q">·</span><span><b>Buquê da noiva, buquê de jogar e lapelas</b><small>de flores naturais</small></span></li></ul></div><div class="fts g3"><figure><img src="a/f26.jpg" alt="Estante de velas" loading="lazy"><figcaption>Estante de velas</figcaption></figure><figure><img src="a/f1.jpg" alt="Jardim suspenso" loading="lazy"><figcaption>Jardim suspenso</figcaption></figure><figure><img src="a/f27.jpg" alt="Moldura de LED" loading="lazy"><figcaption>Moldura de LED</figcaption></figure></div></div>
+  <div class="nao tudo rv"><span>O floral completo</span><em>Tudo o que os outros têm, com as flores nobres</em></div></div></section>
+
+<section class="lado" id="lado"><div class="wrap"><div class="rv"><div class="eyebrow">Comparativo</div><h2 class="h">Lado <i>a lado</i></h2></div>
+  <div class="tw rv"><table><thead><tr><th></th><th><small>Leve e delicado</small>Essencial</th><th><small>Cheio e colorido</small>Privilege</th><th><small>O completo</small>Excellence</th></tr></thead><tbody>
+  <tr class="g"><th colspan="4">Cerimônia</th></tr><tr><th>Arco</th><td>Voal e 2 arranjos</td><td>Em guirlanda</td><td>Coberto de flor</td></tr><tr><th>Aparador</th><td><span class="n">—</span></td><td>1 arranjo</td><td>1 arranjo cheio</td></tr><tr><th>Passarela</th><td>Até 10 mini buquês</td><td>10 floreiras</td><td>Fechada de flor</td></tr><tr class="g"><th colspan="4">Mesas</th></tr><tr><th>Mesa dos noivos</th><td>1 arranjo</td><td>Arranjo frontal</td><td>Arranjo frontal cheio</td></tr><tr><th>Flor no guardanapo</th><td><span class="n">—</span></td><td><span class="s">✓</span></td><td><span class="s">✓</span></td></tr><tr><th>Mesa de doces</th><td>2 pequenos</td><td>2 grandes e 2 pequenos</td><td>2 grandes, 4 pequenos e flores na base</td></tr><tr><th>Convidados, até 10 mesas</th><td>Arranjo baixo e delicado</td><td>Arranjo cheio</td><td>Alto ou baixo, à escolha</td></tr><tr class="g"><th colspan="4">Cores e flores</th></tr><tr><th>Paletas</th><td>2</td><td>4</td><td>4</td></tr><tr><th>Rosas e flores delicadas</th><td><span class="s">✓</span></td><td><span class="s">✓</span></td><td><span class="s">✓</span></td></tr><tr><th>Mais rosas, cravo e glicínia</th><td><span class="n">—</span></td><td><span class="s">✓</span></td><td><span class="s">✓</span></td></tr><tr><th>Flores nobres</th><td><span class="n">—</span></td><td><span class="n">—</span></td><td><span class="s">✓</span></td></tr><tr class="g"><th colspan="4">Buquês e cenários</th></tr><tr><th>Buquê da noiva</th><td><span class="s">✓</span></td><td><span class="s">✓</span></td><td><span class="s">✓</span></td></tr><tr><th>Buquê de jogar e lapelas</th><td><span class="n">—</span></td><td><span class="s">✓</span></td><td><span class="s">✓</span></td></tr><tr><th>Flor nos cenários contratados</th><td><span class="n">—</span></td><td><span class="n">—</span></td><td>Em 2 cenários</td></tr>
+  </tbody></table></div></div></section>
+
+<section class="fecho"><div class="rv"><h2>O seu grande dia, <i>pensado em cada detalhe</i>.</h2><div class="eyebrow">Indaiá Eventos</div></div></section>
+
+<footer><img src="a/logo.png" alt="Indaiá Eventos"><p>O Pacote Floral inclui os arranjos e elementos florais descritos acima. Mesas, mobiliário, louças, doces e cenários aparecem nas fotos, mas não fazem parte do floral. As imagens marcadas como ilustrativas mostram o estilo de cada floral.</p></footer>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});document.querySelectorAll('.rv').forEach(e=>io.observe(e))
+const nav=document.getElementById('nav');function rol(){nav.classList.toggle('cl',scrollY>innerHeight*.6)}addEventListener('scroll',rol,{passive:true});rol()
+</script></body></html>
